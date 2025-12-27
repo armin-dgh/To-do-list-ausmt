@@ -1,7 +1,7 @@
 # Self Food Management Project (C++)
 
 ## Student Information
-- Name: Ali Ahmadi
+- Name: Armin Dehghan
 - Student Number: 40123456
 - Course: Programming Fundamentals
 
